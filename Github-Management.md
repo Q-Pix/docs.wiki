@@ -10,6 +10,9 @@ The Issues log can be found by clicking the tab in the top left of the repositor
 
 ![Finding_Issues_Log](https://user-images.githubusercontent.com/50931637/140835591-1b3526e8-4f95-455f-a5b1-525f0bf0424e.png)
 
-Go to the Issues log and click the "New Issue". It will give you an opportunity to add a title (which should be something short, but adequately describe the issue), and a comment (which should thoroughly explain your issue so someone else can understand what is going on).
+Go to the Issues log and click the **"New Issue"**. It will give you an opportunity to add a title (which should be something short, but adequately describe what needs to be done), and a comment (which should thoroughly explain the issue so someone else can understand what is going on). When you have adequately outlined your issue, click **"Submit new issue"**.
 
+Once you have submitted an issue, it will be listed in the Issues log with a green dot showing its open. Under the title of the issue will be a number which is the number assigned to your issue. You will need this number for documenting/tagging anything you will be doing related to your issue.
+
+![Issue_Number](https://user-images.githubusercontent.com/50931637/140836982-07561b75-1795-452d-ba0a-36728ae5f57d.png)
 
