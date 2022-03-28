@@ -20,7 +20,9 @@ For more information, visit [https://github.com/Q-Pix/Q_PIX_GEANT4/wiki](https:/
 
 ### Q_PIX_RTD
 
-This package will take in the .root file produced in Q_PIX_GEANT4, and a set of parameters. It will then convert each ionization energy deposit (in MeV) into individual electrons, and simulate the diffusion and drift toward the pixel wall according to the parameters. It will output a .root file of each reset, along with other properties of the reset as shown in [https://github.com/Q-Pix/Q_PIX_RTD/wiki](https://github.com/Q-Pix/Q_PIX_RTD/wiki).
+This package will take in the .root file produced in Q_PIX_GEANT4, and a set of parameters. It will then convert each ionization energy deposit (in MeV) into individual electrons, and simulate the diffusion and drift toward the pixel wall according to the parameters. It will output a .root file of each reset, along with other properties of the reset.
+
+For more information, visit [https://github.com/Q-Pix/Q_PIX_RTD/wiki](https://github.com/Q-Pix/Q_PIX_RTD/wiki).
 
 ### qpixar
 
