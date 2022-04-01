@@ -1,13 +1,14 @@
 ## Current Release:
-The current QPix release is QPix v1.0.0. This release includes
+The current QPix release is **QPix v1.0.0**. This release includes
 - qpixg4 v1.0.0
 - qpixrtd v1.0.0
 - qpixar v0.2.0
 
 
 ## Previous Releases:
-QPix v0.2.0 -- Q_PIX_GEANT4 v0.1, Q_PIX_RTD v0.1.2, qpixar v0.2
-QPix v0.1.0  -- Q_PIX_GEANT4 v0.1, Q_PIX_RTD v0.1.1, qpixar v0.1
+**QPix v0.2.0** -- Q_PIX_GEANT4 v0.1, Q_PIX_RTD v0.1.2, qpixar v0.2
+
+**QPix v0.1.0**  -- Q_PIX_GEANT4 v0.1, Q_PIX_RTD v0.1.1, qpixar v0.1
 
 
 
