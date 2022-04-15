@@ -41,9 +41,10 @@ In general feature branches are used to make new additions or features to the co
 Feature/bugfix branches can be made locally from your own command line, and are only to be made off of develop.
 
 ```
-$ git checkout -b develop                    // gets you into the develop branch
-$ git pull --all                             // makes sure your develop branch is up to date
-$ git checkout -b <your branch name here>    // creates a new branch with your branch name
+$ git checkout -b develop                                   // gets you into the develop branch
+$ git pull --all                                            // makes sure your develop branch is up to date
+$ git checkout -b <your branch name here>                   // creates a new branch with your branch name
+$ git push --set-upstream origin <your branch name here>    // creates and sets upstream to be the remote repository
 ```
 
 Those commands should create and place you in a new feature/bugfix branch with your given branch name. This branch should be identical to develop at the time of creation. 
